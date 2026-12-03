@@ -18,4 +18,5 @@ saved_models/
 .vscode/
 .idea/
 .DS_Store
-Thumbs.db
+Thumbs.dbbackend/ai_siem.db
+/backend/ai_siem.db
